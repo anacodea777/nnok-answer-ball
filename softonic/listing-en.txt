@@ -1,0 +1,14 @@
+NAME
+NNOK Answer Ball
+
+SUBTITLE
+Ask a yes-or-no question, get a playful answer
+
+PLATFORM: Web app    BASE LANGUAGE: English    APP LANGUAGES: English, Bengali    VERSION: 1.0
+
+DESCRIPTION
+NNOK Answer Ball is a small web app for those moments when you just can't decide. Think of a question that can be answered with yes or no, then tap the glossy black ball. It shakes, the question mark fades away, and one of twenty short answers appears. Some are an enthusiastic yes, some are a firm no, and a few tell you to sleep on it or ask a friend first.
+
+It works in any modern browser on a computer, tablet or phone. On phones with a motion sensor, you can shake the device instead of tapping. The whole app is available in English and Bengali, and switching language also translates the answer on screen.
+
+There is nothing to install and no account to create. After your first visit, it can also open without an internet connection. The same answer never appears twice in a row, so you can keep asking. Use it to pick what to do tonight, liven up a party, or settle a friendly debate. The answers are random and meant only for fun.
