@@ -1,4 +1,4 @@
-:root { --orange: #ec6d02; --red: #d6101a; --size: min(84vw, 58dvh, 480px); color-scheme: dark; }
+:root { --orange: #ec6d02; --red: #d6101a; --size: min(84vw, 53dvh, 480px); color-scheme: dark; }
 * { box-sizing: border-box; }
 html { background: #000; }
 body {
