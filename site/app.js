@@ -2,6 +2,7 @@
 const TEXT = {
   en: {
     title: 'Answer Ball', fun: 'Just for fun.',
+    privacy: 'Privacy Policy', terms: 'Terms of Service', contact: 'Contact Support',
     idleShake: 'Think of a yes-or-no question, then shake your phone or tap the ball.',
     idle: 'Think of a yes-or-no question, then tap the ball.',
     busy: 'Thinking…',
@@ -17,6 +18,7 @@ const TEXT = {
   },
   bn: {
     title: 'উত্তর বল', fun: 'শুধুই মজার জন্য।',
+    privacy: 'গোপনীয়তা নীতি', terms: 'ব্যবহারের শর্তাবলি', contact: 'সহায়তার জন্য যোগাযোগ',
     idleShake: 'হ্যাঁ বা না-র একটি প্রশ্ন ভাবো, তারপর ফোন ঝাঁকাও বা বলে ট্যাপ করো।',
     idle: 'হ্যাঁ বা না-র একটি প্রশ্ন ভাবো, তারপর বলে ট্যাপ করো।',
     busy: 'ভাবছি…',

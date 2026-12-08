@@ -64,3 +64,15 @@ footer { padding: 8px 20px max(16px, env(safe-area-inset-bottom)); text-align: c
   .answer span { transform: none !important; }
 }
 .sr { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+
+footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; margin-bottom: 4px; }
+footer nav a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; font-size: 16px; text-underline-offset: 4px; }
+main { gap: 32px; padding-block: 24px; }
+
+/* Privacy, terms and contact pages */
+h1 a { color: inherit; display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.doc { display: block; width: 100%; max-width: 700px; margin: 0 auto; padding: 24px 20px 48px; color: #e6dfda; }
+.doc h2 { margin: 0 0 4px; font-size: 30px; line-height: 1.25; color: #fff; }
+.doc h3 { margin: 32px 0 6px; font-size: 19px; color: #fff; }
+.doc p { margin: 0 0 12px; }
+.doc a { color: #ff9a3c; }
