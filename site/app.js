@@ -40,8 +40,8 @@ let canShake = false;       // true once real motion data has arrived
 let askedMotion = false;
 
 // Storage can be blocked; the app works without it.
-function load() { try { return localStorage.getItem('lang'); } catch { return null; } }
-function save(v) { try { localStorage.setItem('lang', v); } catch { /* ignore */ } }
+function load() { try { return localStorage.getItem('nnok-answer-ball-lang'); } catch { return null; } }
+function save(v) { try { localStorage.setItem('nnok-answer-ball-lang', v); } catch { /* ignore */ } }
 
 function render() {
   const t = TEXT[lang];
@@ -97,4 +97,7 @@ document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('clic
 const wanted = new URLSearchParams(location.search).get('lang') || load() || navigator.language.slice(0, 2);
 lang = wanted === 'bn' ? 'bn' : 'en';
 render();
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+// Inside another site's frame (such as itch.io), open links in a new tab and leave offline use to that site.
+const framed = self !== top;
+if (framed) document.querySelectorAll('footer nav a').forEach((a) => { a.target = '_blank'; a.rel = 'noopener'; });
+if (!framed && 'serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

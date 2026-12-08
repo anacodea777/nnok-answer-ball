@@ -1,0 +1,25 @@
+TITLE: NNOK Answer Ball
+PROJECT URL SLUG: nnok-answer-ball
+SHORT DESCRIPTION: Ask a yes-or-no question, get a playful answer
+CLASSIFICATION: Games    KIND: HTML    STATUS: Released    PRICING: No payments
+EMBED: 960 x 720, mobile friendly, fullscreen button
+GENRE: Other    TAGS: casual, random, party-game, short, touch-friendly
+LANGUAGES: English, Bengali    INPUTS: Mouse, Keyboard, Touchscreen
+AI DISCLOSURE: Yes (code, text, graphics drawn by code)
+
+DESCRIPTION
+Can't decide? Let the ball do it.
+
+Think of a question that can be answered with yes or no, then tap the glossy black ball. It shakes, and one of twenty short answers appears. Some are an enthusiastic yes, some are a firm no, and a few tell you to sleep on it or ask a friend first.
+
+How to play
+- Think of a yes-or-no question.
+- Tap or click the ball, or press Space when it is selected.
+- Tap again to ask another question.
+
+Good to know
+- Switch between English and Bengali at any time.
+- The same answer never appears twice in a row.
+- No ads, no accounts, no betting and no prizes. The answers are random and just for fun.
+
+Made with the help of generative AI (Claude).
