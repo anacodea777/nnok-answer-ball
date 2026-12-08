@@ -1,5 +1,5 @@
 // Network first, so updates show at once; the cache is only for offline use.
-const CACHE = 'answer-ball-2';
+const CACHE = 'answer-ball-3';
 const FILES = ['./', 'privacy.html', 'terms.html', 'contact.html', 'style.css', 'app.js', 'logo.png', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys()

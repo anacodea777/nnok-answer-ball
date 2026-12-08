@@ -76,3 +76,5 @@ h1 a { color: inherit; display: flex; align-items: center; gap: 12px; text-decor
 .doc h3 { margin: 32px 0 6px; font-size: 19px; color: #fff; }
 .doc p { margin: 0 0 12px; }
 .doc a { color: #ff9a3c; }
+.support { margin: 0; font-size: 15px; color: #d8cfc8; }
+.support a { display: inline-block; padding: 10px 0; color: #fff; text-underline-offset: 4px; }
